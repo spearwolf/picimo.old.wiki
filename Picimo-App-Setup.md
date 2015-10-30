@@ -16,7 +16,16 @@ var app = new Picimo.App({ alpha: true });  // create a transparent picimo canva
 [Constructor (optional HTMLCanvasElement? canvas = null,
               optional PicimoAppOptions? options = null)]
 interface Picimo.App {
-    readonly attribute Picimo.sg.Scene scene;
+
+    readonly attribute HTMLCanvasElement             canvas;
+    readonly attribute Picimo.sg.Scene               scene;
+             attribute Picimo.sprites.SpriteFactory  sprites;
+             attribute Picimo.webgl.TextureManager   texture;
+             attribute Picimo.webgl.ShaderManager    shader;
+
+    Promise loadTextureAtlas (string url);
+    Promise loadTexture      (string url);
+
 };
 
 dictionary PicimoAppOptions {
