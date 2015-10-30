@@ -6,7 +6,8 @@ _Example:_
 
 ```javascript
 
-var app = new Picimo.App({ alpha: true });  // create a transparent picimo canvas
+var app = new Picimo.App({ alpha: true });  // create a transparent webgl canvas and
+                                            // append it to document.body
 
 ```
 
