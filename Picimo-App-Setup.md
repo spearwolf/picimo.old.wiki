@@ -1,6 +1,6 @@
 # Picimo App Setup
 
-First, you need to create a Picimo.App instance.
+First, you need to create a *Picimo.App* instance.
 
 _Example:_
 
@@ -11,6 +11,41 @@ var app = new Picimo.App({ alpha: true });  // create a transparent webgl canvas
 
 ```
 
+The picimo canvas size will follow the size of the parent dom element. In this example the size of the picimo canvas _is always the same as the size of the document body_.
+
+_Complete Fullscreen Example:_
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>pictures in motion</title>
+    <style>
+      * {
+          padding: 0;
+          margin: 0;
+      }
+      html, body {
+          height: 100%;
+      }
+      body {
+          background-color: #000;
+      }
+      .picimo {
+          position: fixed;
+          top: 0;
+          left: 0;
+      }
+    </style>
+  </head>
+<body>
+  <script src="picimo.js"></script>
+  <script>
+      window.app = new Picimo({ alpha: true });
+  </script>
+</body>
+</html>
+```
 ## Picimo.App Interface Definition
 
 ```
