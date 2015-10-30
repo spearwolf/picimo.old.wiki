@@ -13,13 +13,16 @@ var app = new Picimo.App({ alpha: true });  // create a transparent webgl canvas
 
 The picimo canvas size will follow the size of the parent dom element. In this example the size of the picimo canvas _is always the same as the size of the document body_.
 
+Picimo will always append the classname 'picimo' the the canvas dom element.
+
+
 _Complete Fullscreen Example:_
 
 ```html
 <!DOCTYPE html>
 <html>
   <head>
-    <title>pictures in motion</title>
+    <title>picture in motion</title>
     <style>
       * {
           padding: 0;
