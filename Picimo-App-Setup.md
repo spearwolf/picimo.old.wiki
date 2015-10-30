@@ -63,8 +63,8 @@ interface Picimo.App {
     readonly attribute Picimo.webgl.TextureManager   texture;
     readonly attribute Picimo.webgl.ShaderManager    shader;
 
-    Promise loadTextureAtlas (string url);
-    Promise loadTexture      (string url);
+    Promise<Picimo.core.TextureAtlas>  loadTextureAtlas (string url);
+    Promise<Picimo.core.Texture>       loadTexture      (string url);
 
 };
 
