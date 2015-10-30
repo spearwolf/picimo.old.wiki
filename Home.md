@@ -1,5 +1,5 @@
 ## Picimo Programming Guide
 
-[[1. Install]]
+[[1. Installation]]
 
 [[2. Picimo App Setup|Picimo App Setup]]
