@@ -19,9 +19,10 @@ interface Picimo.App {
 
     readonly attribute HTMLCanvasElement             canvas;
     readonly attribute Picimo.sg.Scene               scene;
-             attribute Picimo.sprites.SpriteFactory  sprites;
-             attribute Picimo.webgl.TextureManager   texture;
-             attribute Picimo.webgl.ShaderManager    shader;
+
+    readonly attribute Picimo.sprites.SpriteFactory  sprites;
+    readonly attribute Picimo.webgl.TextureManager   texture;
+    readonly attribute Picimo.webgl.ShaderManager    shader;
 
     Promise loadTextureAtlas (string url);
     Promise loadTexture      (string url);
@@ -29,12 +30,12 @@ interface Picimo.App {
 };
 
 dictionary PicimoAppOptions {
-    boolean                    alpha?         = false;
-    boolean                    antialias?     = false;
-    boolean                    stats?         = false;
-    HTMLCanvasElement          canvas?        = null;
-    HTMLElement                appendTo?      = null;
-    string|Picimo.utils.Color  bgColor?       = "#000000";
-    string                     assetBaseUrl?  = null;
+    boolean?                    alpha         = false;
+    boolean?                    antialias     = false;
+    boolean?                    stats         = false;
+    HTMLCanvasElement?          canvas        = null;
+    HTMLElement?                appendTo      = null;
+    string|Picimo.utils.Color?  bgColor       = "#000000";
+    string?                     assetBaseUrl  = null;
 };
 ```
